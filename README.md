@@ -296,3 +296,4 @@ Access via browser: `https://<YOUR-EC2-PUBLIC-IP>` *(Accept self-signed certific
    # Run CLI autonomous self-healing skill
    python3 scripts/noc-copilot-cli.py --autofix
    ```
+
