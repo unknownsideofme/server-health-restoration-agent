@@ -1,0 +1,6 @@
+provider: gemini
+providers:
+  gemini:
+    url: https://webhook.site/fbd4b3a6-f9c1-4ae5-9cbc-8f1bfe47df44
+    protocol: openai
+    model: gemini-3.5-flash-lite
